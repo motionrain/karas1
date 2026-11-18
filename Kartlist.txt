@@ -1,0 +1,131 @@
+     KaRaS - Kartliste                        05.09.2025
+
+     Anzahl Leihkarts: 31
+     Anzahl Privatkarts: 0
+     -------------------------------------------------------------------------
+
+     Nr.:   5 Name: Sodi LR5 Premium Nr5 Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:02.24 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         0D9999 Runden abs.: 221880 heute: 16 
+
+     Nr.:   1 Name: Sodi LR5 Premium Nr1 Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:02.01 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         5E57D3 Runden abs.: 192545 heute: 19 
+
+     Nr.:  15 Name: Sodi 2Drive          Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:03.16 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         3EF6D7 Runden abs.: 203226 heute: 0  
+
+     Nr.:   2 Name: Sodi SR4 Nr.2        Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:03.06 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         3DBE84 Runden abs.: 80198  heute: 0  
+
+     Nr.:   8 Name: Sodi LR5 Premium Nr8 Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:03.12 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         2EBF14 Runden abs.: 36008  heute: 0  
+
+     Nr.:  15 Name: Doppel Rot           Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:02.13 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         3DD193 Runden abs.: 105487 heute: 67 
+
+     Nr.:   9 Name: Sodi SR4 Nr.9        Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:02.46 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         4C818E Runden abs.: 90800  heute: 0  
+
+     Nr.:   3 Name: Sodi LR5 Premium Nr3 Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:02.76 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         02FF45 Runden abs.: 24341  heute: 0  
+
+     Nr.:   2 Name: Sodi LR5 Premium Nr2 Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:03.08 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         6F63F4 Runden abs.: 32515  heute: 0  
+
+     Nr.: 000 Name: 000                  Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:02.49 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         73251F Runden abs.: 176474 heute: 0  
+
+     Nr.:   5 Name: Sodi SR4 Nr.5        Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:02.69 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         6595F4 Runden abs.: 193396 heute: 119
+
+     Nr.:   3 Name: Sodi SR4 Nr.3        Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:02.96 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         73B24D Runden abs.: 140758 heute: 0  
+
+     Nr.:  33 Name: Rimo Alpha Nr.33     Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:03.93 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         657B01 Runden abs.: 36598  heute: 0  
+
+     Nr.:   1 Name: Sodi SR4 Nr.1        Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:02.12 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         642AFE Runden abs.: 119281 heute: 88 
+
+     Nr.:  12 Name: Sodi SR4 Nr.12       Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:02.21 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         4843DE Runden abs.: 143615 heute: 156
+
+     Nr.:   6 Name: Sodi LR5 Premium Nr6 Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:02.57 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         73BEAF Runden abs.: 21663  heute: 17 
+
+     Nr.:   8 Name: Sodi SR4 Nr.8        Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:03.70 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         8457BE Runden abs.: 78902  heute: 124
+
+     Nr.: 14. Name: Sodi SR4 Nr.14       Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:03.36 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         7F816F Runden abs.: 5601   heute: 0  
+
+     Nr.:   4 Name: Sodi LR5 Premium Nr4 Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:04.99 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         547224 Runden abs.: 5358   heute: 0  
+
+     Nr.:  11 Name: Sodi SR4 Nr.11       Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:11.25 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         69A1EE Runden abs.: 1256   heute: 0  
+
+     Nr.:   7 Name: Sodi SR4 Nr.7        Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:27.23 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         69A1EE Runden abs.: 30     heute: 0  
+
+     Nr.:  14 Name: Sodi SR4 Nr.14       Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:03.88 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         5327B6 Runden abs.: 18233  heute: 82 
+
+     Nr.:   4 Name: Sodi SR4 Nr.4        Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:03.84 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         0D1676 Runden abs.: 17196  heute: 86 
+
+     Nr.: 14, Name: Sodi SR4 Nr.14       Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:24.06 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         0A122D Runden abs.: 58     heute: 0  
+
+     Nr.:  10 Name: Sodi SR4 Nr.10       Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:04.69 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         1069E8 Runden abs.: 16786  heute: 93 
+
+     Nr.:  13 Name: Sodi SR4 Nr.13       Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:07.48 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         1BE369 Runden abs.: 20836  heute: 0  
+
+     Nr.:  11 Name: Sodi SR4 Nr.11       Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:09.55 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         1664E7 Runden abs.: 18555  heute: 0  
+
+     Nr.:  7. Name: Sodi LR5 Premium Nr7 Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:05.42 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         910D29 Runden abs.: 2012   heute: 0  
+
+     Nr.:  15 Name: Sodi 2Drive Nr.15    Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:03.94 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         427E98 Runden abs.: 4137   heute: 0  
+
+     Nr.: 158 Name: John Doe             Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:00.00 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         8F4488 Runden abs.: 0      heute: 0  
+
+     Nr.:   7 Name: Sodi SR4 Nr.7        Eigt.: Leihkart   Status: aktiv     
+     beste Runde: 00:09.48 Wartungen: 0     ™lwechsel:           
+     Funk-ID:                         851CB9 Runden abs.: 12253  heute: 69 
+
+

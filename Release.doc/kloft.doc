@@ -1,0 +1,31 @@
+{\rtf1\ansi\ansicpg1252\uc1 \deff0\deflang1033\deflangfe1031{\fonttbl{\f0\froman\fcharset0\fprq2{\*\panose 02020603050405020304}Times New Roman;}{\f1\fswiss\fcharset0\fprq2{\*\panose 020b0604020202020204}Arial;}{\f3\froman\fcharset2\fprq2{\*\panose 05050102010706020507}Symbol;}{\f11\fswiss\fcharset0\fprq2{\*\panose 00000000000000000000}MS Sans Serif;}}{\colortbl;\red0\green0\blue0;\red0\green0\blue255;\red0\green255\blue255;\red0\green255\blue0;\red255\green0\blue255;\red255\green0\blue0;\red255\green255\blue0;\red255\green255\blue255;\red0\green0\blue128;\red0\green128\blue128;\red0\green128\blue0;\red128\green0\blue128;\red128\green0\blue0;\red128\green128\blue0;\red128\green128\blue128;\red192\green192\blue192;}{\stylesheet{\nowidctlpar\widctlpar\adjustright \f11\fs20\cgrid \snext0 Normal;}{\*\cs10 \additive Default Paragraph Font;}}{\*\listtable{\list\listtemplateid-1\listsimple{\listlevel\levelnfc0\leveljc0\levelfollow0\levelstartat0\levelspace0\levelindent0{\leveltext\'01*;}{\levelnumbers;}}{\listname ;}\listid-2}}{\*\listoverridetable{\listoverride\listid-2\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc23\leveljc0\levelfollow0\levelstartat0\levelold\levelspace0\levelindent360{\leveltext\'02\u-3913 ?\'00;}{\levelnumbers\'02;}\f3\fbias0 }}\ls1}{\listoverride\listid-2\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc23\leveljc0\levelfollow0\levelstartat0\levelold\levelspace0\levelindent360{\leveltext\'02\u-3913 ?\'00;}{\levelnumbers\'02;}\f3\fbias0 }}\ls2}{\listoverride\listid-2\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc23\leveljc0\levelfollow0\levelstartat0\levelold\levelspace0\levelindent360{\leveltext\'02\u-3913 ?\'00;}{\levelnumbers\'02;}\f3\fbias0 }}\ls3}}{\info{\operator Hauke Wessels}{\creatim\yr1998\mo3\dy13\hr10\min31}{\revtim\yr1998\mo3\dy13\hr10\min34}{\version2}{\edmins0}{\nofpages1}{\nofwords271}{\nofchars1547}{\*\company  }{\nofcharsws1899}{\vern73}}\margl1417\margr1417\margt1417\margb1134 \endnotes\aendnotes\aftnstart0\hyphhotz0\aftnnar\lytprtmet\hyphcaps0\viewkind1\viewscale100\pgbrdrhead\pgbrdrfoot \fet0\sectd \linex0\headery709\footery709\colsx709\endnhere\sectdefaultcl {\*\pnseclvl1\pnucrm\pnstart1\pnindent720\pnhang{\pntxta .}}{\*\pnseclvl2\pnucltr\pnstart1\pnindent720\pnhang{\pntxta .}}{\*\pnseclvl3\pndec\pnstart1\pnindent720\pnhang{\pntxta .}}{\*\pnseclvl4\pnlcltr\pnstart1\pnindent720\pnhang{\pntxta )}}{\*\pnseclvl5\pndec\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}{\*\pnseclvl6\pnlcltr\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}{\*\pnseclvl7\pnlcrm\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}{\*\pnseclvl8\pnlcltr\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}{\*\pnseclvl9\pnlcrm\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}\pard\plain \nowidctlpar\widctlpar\adjustright \f11\fs20\cgrid {\f1\fs28\lang1031 Informationen zur Kloftanzeigen-Steuerung
+\par }\pard \nowidctlpar\widctlpar\adjustright {\f1\fs24\lang1031 
+\par Zur Anbindung einer Kloftanzeige an KaRaS brauchen einfach nur folgende
+\par Schritte durchgeführt werden:
+\par 
+\par 1. Kloft-Anzeige an eine Serielle Schnittstelle anschließen.
+\par     Dabei ist es unbedingt wichtig, daß die Schnittstelle korrekt 
+\par     unter Windows95 eingerichtet ist und diese Schnittstelle einen
+\par     eigenen IRQ hat (bei Standardkarten), damit sie parallel zu den
+\par     anderen Schnittstellen betrieben werden kann.
+\par 2. Die Anzeige muß unter Einstellungen - Anschlüsse erkannt werden.
+\par     Dazu klicken Sie einfach auf den Button "Scan" und KaRaS sucht
+\par     automatisch alle Schnittstellen ab. Ist die Anzeige nicht gefunden 
+\par     worden, so kontrollieren Sie bitte die Stecker und die Einrichtung 
+\par     der Schnittstelle unter Windows95.
+\par     Die Anzeige muß eingeschaltet sein, damit sie erkannt werden kann.
+\par 3. Ist die Anzeige erkannt, dann können Sie rechts die neue Gerätezahl
+\par     eintragen. Dies wird sonst automatisch beim nächsten Programmstart
+\par     gemacht.
+\par 
+\par 
+\par Zur Anzeigensteuerung:
+\par 
+\par {\pntext\pard\plain\f3\cgrid \loch\af3\dbch\af0\hich\f3 \'b7\tab}}\pard \fi-360\li360\nowidctlpar\widctlpar{\*\pn \pnlvlblt\ilvl0\ls1\pnrnot0\pnf3\pnindent360 {\pntxtb \'b7}}\ls1\adjustright {\f1\fs24\lang1031 Die Zeit auf der Anzeige läuft genau wie die Zuschaueranzeige von KaRaS rückwärts bei Zeitrennen und vorwärts bei Rundenrennen.}{\f0\lang1031 
+\par {\pntext\pard\plain\f3\cgrid \loch\af3\dbch\af0\hich\f3 \'b7\tab}}\pard \fi-360\li360\nowidctlpar\widctlpar{\*\pn \pnlvlblt\ilvl0\ls2\pnrnot0\pnf3\pnindent360 {\pntxtb \'b7}}\ls2\adjustright {\f1\fs24\lang1031 Fahren mehr Karts, als auf der Anzeige angezeigt werden können, dann blättert die Anzeige genauso wie die Zuschaueranzeige in der eingestellten Sekundenzahl (Einstellungen - Anzeige: Blättersekunden). Die Anzeige blättert, wenn unter Einstellungen - Anzeige für den Kartüberlauf Blättern oder Schrumpfen eingestellt ist. Hat man dort allerdings Verwerfen eingestellt, dann werden alle Karts verworfen, die nicht mehr auf das Display passen.}{\f0\lang1031 
+\par {\pntext\pard\plain\f3\cgrid \loch\af3\dbch\af0\hich\f3 \'b7\tab}}\pard \fi-360\li360\nowidctlpar\widctlpar{\*\pn \pnlvlblt\ilvl0\ls3\pnrnot0\pnf3\pnindent360 {\pntxtb \'b7}}\ls3\adjustright {\f1\fs24\lang1031 Die Karts sind in der gleichen Rangfolge sortiert, wie in der Zuschaueranzeige von KaRaS. D.h. die Sortierung wird über Einstellungen - Anzeige geändert.}{\f0\lang1031 
+\par {\pntext\pard\plain\f3\cgrid \loch\af3\dbch\af0\hich\f3 \'b7\tab}}\pard \fi-360\li360\nowidctlpar\widctlpar{\*\pn \pnlvlblt\ilvl0\ls3\pnrnot0\pnf3\pnindent360 {\pntxtb \'b7}}\ls3\adjustright {\f1\fs24\lang1031 Bitte beachten Sie, daß für die Anzeigensteuerung eine Erweiterung von KaRaS nötig ist, die sie bei uns bestellen können.}{\f0\lang1031 
+\par }\pard \nowidctlpar\widctlpar\adjustright {\f0\lang1031 
+\par 
+\par }{\f0 
+\par }}

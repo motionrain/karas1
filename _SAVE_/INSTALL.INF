@@ -1,0 +1,47 @@
+[INFORMATION]
+;
+; Mr. Setup
+; Installation Script
+;
+; Built by
+; Mr. Setup 3.00 32-bit
+;
+; 05-07-1997 17:05:29
+;
+PRODUCT=KaRaS.System
+VERSION=2.48
+TARGET="KaRaS"
+FILESIZE=2498560,0,0
+PACKER=STANDARD
+DEKOMPRIMIERERAUFRUF=
+BITMAP=karas.bmp
+
+[TARGETDIRS]
+TDIR_0="Werbung"
+TDIR_1="Logos"
+TDIR_2="Release.doc"
+
+[DIRS]
+
+[FILES]
+
+[DATAFILES]
+DEFAULT_0=1,ALWAYS,"disk1\_target_\", "karas.exe", "$(target)\", "karas.exe",ASK
+DEFAULT_1=1,ALWAYS,"disk1\_target_\", "Liesmich.txt", "$(target)\", "Liesmich.txt",ASK
+DEFAULT_2=1,ALWAYS,"disk1\_target_\Werbung\", "WERB1.BMP", "$(target)\Werbung\", "WERB1.BMP",ASK
+DEFAULT_3=1,ALWAYS,"disk1\_target_\", "KARAS.HLP", "$(target)\", "KARAS.HLP",ASK
+DEFAULT_4=1,ALWAYS,"disk1\_target_\", "KARAS.BMP", "$(target)\", "KARAS.BMP",ASK
+DEFAULT_5=1,ALWAYS,"disk1\_target_\Logos\", "beispiel.bmp", "$(target)\Logos\", "beispiel.bmp",ASK
+DEFAULT_6=1,ALWAYS,"disk1\_target_\", "KARAS.Key", "$(target)\", "KARAS.Key",ASK
+DEFAULT_7=1,ALWAYS,"disk1\_target_\RELEASE.DOC\", "Kloft.doc", "$(target)\release.doc\", "kloft.doc",ASK
+DEFAULT_8=1,ALWAYS,"disk1\_target_\RELEASE.DOC\", "NOTIZEN.DOC", "$(target)\release.doc\", "history.doc",ASK
+DEFAULT_9=1,ALWAYS,"disk1\_target_\", "tdxmw32.dll", "$(target)\", "tdxmw32.dll",ASK
+
+[PROGS]
+GROUP1=KaRaS,$(WINDIR)\karas.grp
+ITEM1=KaRaS.System,$(TARGET)\karas.exe
+ITEM2=KaRaS.System Handbuch,$(TARGET)\karas.hlp
+
+[]
+=
+

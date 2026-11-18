@@ -1,0 +1,47 @@
+Hinweise zum Logo:
+------------------
+
+Das Logo sollte ca. 450 x 300 Bildpunkte groß sein, es kann etwas
+breiter sein, sollte aber nicht viel höher sein.
+Logos werden nur als Windows-Bitmap verwendet.
+
+Farbdruck müßte zwar schon funktionieren, allerdings 
+werden farbige Bilder auf SW-Druckern nicht richtig 
+gewandelt, so daß das Ergebnis zwar lesbar, aber nicht
+unbedingt sehr nahe am Original ist. Deswegen empfehlen
+wir in der aktuellen Version nur SW-Bitmaps als Logo 
+zu verwenden.
+Ein Beispiel liegt im Ordner \logos.
+
+
+Hinweise zu Werbungs-Bilder:
+----------------------------
+
+Die Bilder sollten mindestens ca. 300 x 85 Bildpunkte groß sein.
+Sind sie größer, werden sie automatisch auf die passende größe 
+angepaßt.
+Ein Beispiel liegt im Ordner \werbung.
+
+
+Weiterverwenden der alten Daten:
+--------------------------------
+
+Die alten Kart-Daten können natürlich weiterverwendet werden.
+Bitte sichern Sie die Daten vor der Installation. Die Daten
+zum Kart befinden sich in der Datei: Karts.dat.
+
+Die Daten werden durch das Programm automatisch in das neue
+Format konvertiert.
+Die alten Einstellungen können leider nicht übernommen werden, 
+da sich einfach zu viel geändert hat.
+
+Die Wartungsdaten können ebenfalls weiterverwendet werden.
+Dazu kopieren Sie, wie bei der karts.dat die Watung.dat und 
+die bezeichner.dat in den neuen Ordner. Sollten dort bereits
+schon solche Dateien existieren, so löschen Sie diese und 
+kopieren Ihre alten Daten hinein.
+
+
+Mit freundlichen Grüßen,
+
+Ihr M-Quadrat Team.
